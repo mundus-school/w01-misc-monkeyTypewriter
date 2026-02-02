@@ -10,3 +10,5 @@ Text is stored in browsers localStorage and thus will not continue working "in t
 ## How to run:
 Download files and run index.html in browser
 
+## Preview:
+https://mundus-school.github.io/w01-misc-monkeyTypewriter/
